@@ -1,0 +1,232 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+}
+
+/* Header */
+header {
+    background-color: #080808;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 2px solid #e50914;
+}
+
+header h1 {
+    color: #e50914;
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e50914;
+}
+
+/* Home Page */
+.home {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(
+        rgba(0,0,0,0.7),
+        rgba(0,0,0,0.8)
+    ), url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba")
+    center/cover;
+}
+
+.home h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.home p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.home a {
+    background-color: #e50914;
+    color: white;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* Movie Heading */
+.movie-title {
+    text-align: center;
+    font-size: 32px;
+    margin: 40px 0 20px;
+    color: #e50914;
+}
+
+/* Movie Cards */
+.movie-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px;
+}
+
+.movie-card {
+    width: 220px;
+    background-color: #1f1f1f;
+    text-align: center;
+    padding: 12px;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.movie-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(229,9,20,0.3);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.movie-card h3 {
+    margin: 15px 0 8px;
+    font-size: 20px;
+}
+
+.movie-card p {
+    color: #aaa;
+    margin-bottom: 15px;
+}
+
+.movie-card a {
+    display: block;
+    background-color: #e50914;
+    color: white;
+    padding: 11px;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.movie-card a:hover {
+    background-color: #b20710;
+}
+
+/* Booking Form */
+form {
+    background-color: #1f1f1f;
+    width: 90%;
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+}
+
+form h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #e50914;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background-color: #333;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 6px;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #e50914;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b20710;
+}
+
+/* Contact Page */
+.contact {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.contact h2 {
+    color: #e50914;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    margin: 15px;
+    color: #ccc;
+}
+
+/* Footer */
+footer {
+    background-color: #080808;
+    color: #aaa;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+        display: inline-block;
+    }
+
+    .home h2 {
+        font-size: 30px;
+    }
+
+    .movie-card {
+        width: 85%;
+        max-width: 280px;
+    }
+}
+.booking
+{
+text-align: center;
+}

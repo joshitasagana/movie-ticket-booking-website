@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>CineBook 🎬</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="movies.html">Movies</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<h2 class="heading">Book Your Tickets</h2>
+
+<div class="booking">
+
+    <label>Select Movie:</label>
+    <select id="movie">
+        <option>Leo</option>
+        <option>Jailer</option>
+        <option>Vikram</option>
+    </select>
+
+    <label>Select Date:</label>
+    <input type="date" id="date">
+
+    <label>Select Time:</label>
+    <select id="time">
+        <option>10 AM</option>
+        <option>2 PM</option>
+        <option>6 PM</option>
+    </select>
+
+    <label>Number of Tickets:</label>
+    <input type="number" id="tickets" min="1" value="1">
+
+    <button onclick="bookTicket()">Book Ticket</button>
+
+</div>
+
+<footer>
+    <p>© 2026 CineBook</p>
+</footer>
+
+</body>
+</html>
